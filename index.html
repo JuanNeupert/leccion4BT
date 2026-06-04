@@ -1,0 +1,201 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RockMarket</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="ASSETS/CSS/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                RockMarket
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Piedras
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Ofertas
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <header class="text-center p-5">
+
+        <h1>
+            RockMarket
+        </h1>
+
+        <p>
+            Compra y venta profesional de piedras premium
+        </p>
+
+    </header>
+
+    <main class="contenedor-principal">
+
+        <section class="productos">
+
+            <div class="card">
+
+                <img src="ASSETS/IMG/piedra1.jpg" class="card-img-top" alt="Piedra premium">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Piedra Premium
+                    </h5>
+
+                    <p class="card-text">
+                        Piedra cuidadosamente seleccionada por expertos.
+                    </p>
+
+                    <button class="btn btn-primary btn-comprar">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="ASSETS/IMG/piedra2.jpg" class="card-img-top" alt="Piedra gamer">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Piedra Gamer RGB
+                    </h5>
+
+                    <p class="card-text">
+                        Incrementa FPS emocionalmente.
+                    </p>
+
+                    <button class="btn btn-primary btn-comprar">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="ASSETS/IMG/piedra3.jpg" class="card-img-top" alt="Piedra energética">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Piedra Energética
+                    </h5>
+
+                    <p class="card-text">
+                        Aumenta productividad en un 0%.
+                    </p>
+
+                    <button class="btn btn-primary btn-comprar">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <aside class="aside">
+
+            <h2>
+                Noticias del mercado
+            </h2>
+
+            <p>
+                El precio internacional de la piedra subió un 300%.
+            </p>
+
+            <p>
+                Nueva piedra edición limitada agotada en 3 minutos.
+            </p>
+
+        </aside>
+
+    </main>
+
+        <!-- Modal -->
+    <div id="modal" class="modal">
+
+        <div class="modal-contenido">
+
+            <button id="cerrar-modal" class="btn btn-danger">
+                Cerrar
+            </button>
+
+            <h2>Compra realizada</h2>
+
+            <p>Gracias por comprar una de nuestras piedras.</p>
+
+        </div>
+
+    </div>
+
+    <button id="btn-arriba" class="btn btn-primary">
+    Volver arriba
+    </button>
+
+    <footer class="text-center p-4 bg-dark text-light">
+
+        <p>
+            RockMarket - 2026
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="ASSETS/JS/app.js"></script>
+
+</body>
+
+</html>
