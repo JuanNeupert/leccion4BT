@@ -1,0 +1,18 @@
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> git --version 
+git version 2.54.0.windows.1
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> git add .
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> git commit -m "cambios en el boton arriba"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> git push
+Everything up-to-date
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\Juan Neupert\Desktop\clases\mod2lec4Bootstrap> 
